@@ -24,7 +24,7 @@
         <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Login</a></li>
       </ul>
     </div>
@@ -47,9 +47,11 @@
 
     <form onsubmit="return showMsg()">
 
-      <input class="form-control mb-2" placeholder="Name">
-      <input class="form-control mb-2" placeholder="Email">
-      <textarea class="form-control mb-2" placeholder="Message"></textarea>
+      <input class="form-control mb-2" placeholder="Name" required>
+
+      <input class="form-control mb-2" type="email" placeholder="Email" required>
+
+      <textarea class="form-control mb-2" rows="5" placeholder="Message" required></textarea>
 
       <button class="btn btn-primary w-100">
         Send
@@ -59,12 +61,12 @@
 
   </div>
 
-  <!-- MAP -->
+  <!-- MAP IMAGE -->
   <div class="col-md-6">
-    <div class="bg-secondary d-flex align-items-center justify-content-center"
-         style="height:250px;">
-      Google Map Placeholder
-    </div>
+    <img src="c.png"
+         alt="Map"
+         class="img-fluid rounded"
+         style="height:250px; width:100%; object-fit:cover;">
   </div>
 
 </div>
@@ -72,19 +74,21 @@
 <hr>
 
 <!-- ADDRESS -->
-<h5>Address</h5>
+<h5>Address Information</h5>
 <p>Hyderabad, Telangana</p>
-<p>Email: institute@mail.com</p>
-<p>Phone: 9876543210</p>
+<p>Email: info@coursenow.com</p>
+<p>Phone: +91 9876543210</p>
 
 </div>
 
 <script>
 function showMsg(){
- document.getElementById("msg").classList.remove("d-none");
- return false;
+    document.getElementById("msg").classList.remove("d-none");
+    return false;
 }
 </script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
